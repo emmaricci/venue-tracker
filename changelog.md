@@ -1,5 +1,63 @@
 # Changelog
 
+## 2026-11-20 — Run 3 (manual, full refresh)
+
+All 13 venues re-checked except ACM HEALTH, whose pages sit behind ACM's bot protection. 24 new date entries; the tracker now holds 127 dates across 13 venues.
+
+### CHI student volunteers: the call exists now
+
+Emma asked specifically. The SV call went up on **2026-11-07**, after the last run found no page, and it lives as a blog post rather than a track page.
+
+- Lottery enrolment opened 12 Nov 2026 and **closes 1 Feb 2027 AoE**; results 8 Feb 2027; orientation 9 May 2027. Applications go through new.chisv.org, not email.
+- Caution worth carrying: the page's body text reads "February 1st, **2026** AoE" while its own table says Feb 1 2027. The 2026 is a typo, but the day is worth confirming before relying on it.
+- Two related SV dates added: the recommendation form closes 15 Jan 2027, and the SV T-shirt design competition closes 15 Jan 2027 AoE.
+
+### CSCW 2027 — dates and venue, still rolling
+
+From the site Emma supplied. **16-20 October 2027 at the Loews Philadelphia Hotel, Philadelphia PA.** The rolling model is re-confirmed in new wording: "There is no secret deadline!" Papers must be accepted at PACM HCI (CSCW) or TOCHI, and acceptance before the program is set earns an invitation to present; that cutoff is not dated. DC and SV chairs are now named but neither has a page or a date.
+
+### HAIC 2027 — full call published, and it is close
+
+The biggest change for planning. HAIC replaced its vague "Late January 2027" with a complete call:
+
+- **Abstract 21 January 2027**, full submission **28 January 2027** (covers both Papers and the Industry & Practice Track)
+- Reviews 25 March, rebuttal 25 March - 1 April, notification 15 April, camera-ready 29 April 2027
+- Submission portal opens December 2026; Demos and Doctoral Consortium deadlines are still "to be announced"
+- No time zone appears anywhere in the call, so stored instants assume 23:59 AoE
+
+### UIST 2027 — site is live, and the old projection was wrong
+
+**26-29 October 2027 at VIECON, Vienna.** Abstract **31 March**, full paper **7 April**, supplementary materials **9 April**. The projection carried since run 1 (23 and 30 March) was off by about a week and has been replaced. Two gaps on the page: it states neither a year nor a time zone beside the deadlines, so the stored instants assume 2027 and 23:59 AoE.
+
+### Changed date, flagged per policy
+
+**ML4H camera-ready moved 7 November to 13 November 2026.** The earlier value was marked tentative on the official page; the page now gives the later date plainly. Both have passed. Also new: **presenting-author registration closes 24 November 2026**, which is the nearest live deadline in the tracker.
+
+### Resolved from earlier runs
+
+- **DIS 2027 Doctoral Consortium now has dates**: submission 19 Feb 2027, notification 19 Mar, camera-ready 16 Apr. Unlike DIS's other pages this one carries no AoE footnote, so no time zone is stated.
+- **MLHC domain confusion is settled.** www.mlforhc.org now 302-redirects to mlhc.org, and mlhc.org serves the genuine conference site. The unrelated organisation's content seen on run 1 is gone. Still no call for papers: "11-13 August 2027, ETH Zurich. Details coming soon."
+- **ICMI 2027 is confirmed not announced.** https://icmi.acm.org/2027/ returns a clean HTTP 404, where earlier runs could not reach it at all. Nothing projected, since ICMI 2026's deadlines were repeatedly extended.
+
+### New tracks found
+
+CHI 2027: Digital Experience Competition (submission 4 Dec 2026), a Journals track (14 Jan 2027), and a second Student Mentoring Program strand, "Building a Research Cohort for Students", which has no deadline because places are first come, first served with no application. DIS 2027: Interactivity & Arts (submission 19 Feb 2027 AoE). CHIL 2027: OpenReview accounts due 15 Jan 2027 and reviews released 12 Mar 2027; the conference is **28-30 June 2027 in Chicago**, which is new.
+
+### Two contradictions on official pages
+
+Both are recorded with the safer date stored and the conflict in the note.
+
+1. **CHI registration deadline.** The Papers and Workshops pages say 4 Mar 2027; the Student Mentoring Program Roundtable page says 18 Mar 2027 for the same thing. Keeping 4 March.
+2. **DIS Pictorials camera-ready.** The Important Dates table says 16 Apr 2027; the body text on the same page says 28 Apr 2027. Keeping 16 April.
+
+### Still unresolved
+
+- **CHI 2027 has no Doctoral Consortium**, and the two Student Mentoring Program tracks look like this cycle's replacement without anything official saying so. No Late-Breaking Work track either. No CHI travel grant page; the Roundtable page points to the SIGCHI Gary Marsden Travel Fund instead.
+- **UbiComp/ISWC 2027** still has only its Seoul dates (3-7 Oct 2027); ubicomp.org serves the 2026 site and no 2027 call exists.
+- **IMWUT** cycle dates stand as confirmed from the guidance Emma supplied on 2026-11-01; dl.acm.org remains unreadable.
+- **ACM HEALTH was not re-checked** this run and keeps its 2026-11-01 check date, so the dashboard will flag it as stale after 1 December. The 1 Feb 2027 special-section close is unaffected.
+- **ML4H 2027** and **IH'27** are not announced.
+
 ## 2026-11-01 — Run 2b (manual, same day)
 
 Changes Emma asked for directly, on top of the automated Run 2 earlier the same day.
