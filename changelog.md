@@ -1,5 +1,36 @@
 # Changelog
 
+## 2026-11-22 — Run 4 (manual): NeurIPS added
+
+Emma asked to add ML4H, NeurIPS, UbiComp/IMWUT and CHIL. Three of the four were already tracked — ML4H (8 dates), UbiComp (9) and IMWUT (6) as separate entries, and CHIL (11) — so only **NeurIPS** was new. It is added with 20 dates, bringing the tracker to 14 venues and 147 dates. A line was appended to `venues.md` so the scheduled run keeps it.
+
+### NeurIPS 2026 — upcoming, and multi-site
+
+**Sydney 6-12 December 2026 is the main venue, with satellite sites in Atlanta and Paris, both 9-13 December.** Accepted authors submitted a site preference form and were assigned a location. Sydney runs Expo 6 Dec, tutorials 7 Dec, main conference 8-10 Dec, workshops and competitions 11-12 Dec. Worth noting the overlap: ML4H 2026 is 6-7 December in Sydney, against NeurIPS's Sydney dates.
+
+Every submission deadline for the 2026 cycle has passed: abstract 4 May, paper 6 May, reviews 22 July, notification 24 September, camera-ready 6 November, all AoE. NeurIPS runs discussion periods rather than a rebuttal deadline. The Evaluations & Datasets track, formerly Datasets & Benchmarks, shares the main track's dates exactly.
+
+Two items are still live: complimentary registrations and final schedules are due **2 December 2026 at 12:00 AEDT**, and the career site accepts applications until **8 December 2026**, closing 12 January 2027.
+
+### One scope limit worth knowing
+
+NeurIPS financial assistance covers **registration and accommodation only**. The page states plainly that no travel support is provided, so despite being filed under the travel-grant category there is no travel award. Applications for 2026 closed 6 October.
+
+### NeurIPS 2027 deliberately not projected
+
+Every 2027 URL on neurips.cc returns a client error, so no dates exist to record. Nothing is estimated. Only one cycle has been verified here, and the single-cycle projection this tracker previously attempted — UIST 2027 — proved a week wrong when the real dates appeared, so the note records early May as a planning hint rather than storing a date that would show up in countdowns as if it were real.
+
+### Conflicts on official pages
+
+Both stored with the earlier date and the conflict in the note, consistent with how the tracker has handled these before.
+
+1. **Tutorials proposal deadline**: the tutorials call says 3 July 2026, the Dates page says 4 July.
+2. **Workshop applications opening**: the call says 21 April 2026, the Dates page says 20 April.
+
+### Category note
+
+The NeurIPS career site deadline is filed under `event` because no existing category fits a recruiting deadline. Flagging rather than adding a new category value for a single entry.
+
 ## 2026-11-20 — Run 3 (manual, full refresh)
 
 All 13 venues re-checked except ACM HEALTH, whose pages sit behind ACM's bot protection. 24 new date entries; the tracker now holds 127 dates across 13 venues.
