@@ -1,5 +1,62 @@
 # Changelog
 
+## 2026-12-07 — Run 6 (manual, targeted)
+
+A six-day follow-up to the scheduled 1 December run, not another full sweep. Re-checked only the pages that could plausibly have moved and that matter soonest: the January deadline cluster, plus the three items Run 5 could not verify. 150 dates.
+
+### CHI student volunteer typo is fixed
+
+The SV call previously read "February 1st, **2026** AoE" in its body text against Feb 1 2027 in its table, which this tracker flagged on 2026-11-20. The body now reads 2027, and the Important Dates section states plainly that all times are Anywhere on Earth. Both the date and the time zone are settled, and the entry's time zone field moves from unstated to AoE.
+
+### NeurIPS 2027 has a continent
+
+The Future Meetings page now lists "2027 -- Europe". No city, no dates, no deadlines, and the 2027 conference pages still error out. Recorded as partial news on the existing entry; still not projected, for the reason already on file — this tracker's only single-cycle projection, UIST 2027, came out a week wrong.
+
+### UIST doctoral symposium day added
+
+26 October 2027, alongside the workshops and the day before the main conference. This is the event day, not a deadline; no UIST 2027 doctoral symposium submission deadline exists yet. The UIST deadlines still carry neither a year nor a time zone on the official page.
+
+### Re-checked, unchanged
+
+HAIC 2027 (abstract 21 Jan, submission 28 Jan) is unchanged, the submission portal has still not opened, and the Demo and Doctoral Consortium deadlines are still "to be announced". DIS 2027 and CHIL 2027 are unchanged, and CHIL's submission route is now named as an OpenReview group.
+
+### Still unresolved
+
+- **DIS Pictorials camera-ready** remains contradictory on ACM's own page: 16 Apr 2027 in the Important Dates table, 28 Apr 2027 in the body text. Storing the earlier date.
+- **ACM HEALTH and ACM IMWUT** were tried again and dl.acm.org is still behind bot protection. Neither date has been independently re-confirmed since first recording. Both stay confirmed rather than downgraded, since they came from official sources rather than estimates, but the notes now record the failed re-check.
+
+### Housekeeping
+
+The 1 December scheduled run left two helper scripts in a `_to_delete/` folder, because deleting inside the mounted folder is disabled and that is the documented fallback. `_to_delete/` is now in `.gitignore` so it never reaches the repo, and the scheduled task's instructions have been changed to keep scratch outside the mounted folder so it stops happening.
+
+## 2026-12-01 — Run 5 (scheduled, monthly)
+
+All 14 venues re-checked. The tracker now holds 149 dates (was 147): one correction and two new dates this run; everything else reconfirmed unchanged.
+
+### MLHC 2027 — the call for papers starts to take shape
+
+mlhc.org has moved past a bare "Details coming soon." It now publishes two dates for the 2027 cycle:
+
+- **Submission portal opens 16 April 2027** (not a deadline — just when submissions can start)
+- **Decision notifications 2 July 2027**
+
+There is still no submission closing deadline and no clinical-abstract deadline; the call for papers itself still reads "More details coming soon." Both new dates are added as separate entries (`manuscript` and `notification`) rather than attached to the existing "Papers: submission" line, since neither is actually the deadline that line is tracking. Conference dates (11-13 Aug 2027, ETH Zurich) are unchanged.
+
+### ACM UbiComp/ISWC 2027 — venue name corrected
+
+The official UbiComp/ISWC 2027 site (ubicomp.org/ubicomp-iswc-2027/) is now live, confirming Oct 3-7, 2027 in Seoul. It names the venue as **Grand Walkerhill Seoul** — the tracker had been carrying "Seoul Dragon City" from a generic SIGCHI events listing, which was wrong. Corrected directly against the official site. The homepage field was also updated to point at the 2027 site now that it exists. Still no call for papers or track deadlines (workshops, posters/demos, SV, travel grants) for the 2027 cycle.
+
+### Everything else: reconfirmed, no changes
+
+ACM CHI 2027, ACM IMWUT, ACM CSCW 2027, ACM UIST 2027, ACM DIS 2027, CHIL 2027, ML4H 2026, ACM Interactive Health, HAIC 2027, ACM ICMI, and NeurIPS were all re-checked against their official pages and every date, status, and open item matches what was already on file — including the DIS camera-ready conflict (16 Apr table vs. 28 Apr body text, still unresolved on ACM's own page) and all of CHI's long-standing unknowns (Late-Breaking Work, Doctoral Consortium, travel grants).
+
+ML4H 2026 is days away (6-7 Dec, Sydney); its full Important Dates table was checked line by line with no further last-minute changes beyond the ones already flagged in past runs.
+
+### Could not verify this run
+
+- **ACM HEALTH** (Special Section on Human-Centered Computing in Healthcare, closes 1 Feb 2027): dl.acm.org remains blocked by bot protection, and the specific PDF call previously cited is now *also* unreachable. Could not independently re-confirm the date this run. Left as confirmed, since it was originally read from an official PDF rather than estimated — not downgraded, per policy.
+- **ACM IMWUT** quarterly cycle dates (1 Feb / 1 May / 1 Nov): still resting on the journal's own submission guidance rather than an independently verifiable page. Checked again whether the UbiComp/ISWC 2027 site restates them (as past UbiComp CFPs have for IMWUT); it does not yet carry a call for papers at all. Left as confirmed and unchanged.
+
 ## 2026-11-22 — Run 4 (manual): NeurIPS added
 
 Emma asked to add ML4H, NeurIPS, UbiComp/IMWUT and CHIL. Three of the four were already tracked — ML4H (8 dates), UbiComp (9) and IMWUT (6) as separate entries, and CHIL (11) — so only **NeurIPS** was new. It is added with 20 dates, bringing the tracker to 14 venues and 147 dates. A line was appended to `venues.md` so the scheduled run keeps it.
